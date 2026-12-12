@@ -1,0 +1,20 @@
+{
+  "name": "enterprise-app-sme",
+  "version": "1.0.0",
+  "description": "Full-lifecycle Application SME for architecture reuse, code development, refactoring, reviews, upgrades, debugging, JVM/memory leak diagnostics, testing, and production support.",
+  "agents": [
+    "agents/app-sme.agent.md"
+  ],
+  "skills": [
+    "skills/solution-architect",
+    "skills/code-dev",
+    "skills/refactor",
+    "skills/code-review",
+    "skills/upgrade",
+    "skills/debug-rca",
+    "skills/leak-detection",
+    "skills/prod-support",
+    "skills/testing"
+  ],
+  "mcp": ".mcp.json"
+}
